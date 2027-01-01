@@ -1,0 +1,5 @@
+format=1
+release=202701012259
+platform=android
+versionCode=526979
+file 8b14dc8e0ed660c6ce9eb4d8b82dcaa09a36dfd00db25649cf69ef5bd9dc81c1 43814275 ClassicAge.apk
